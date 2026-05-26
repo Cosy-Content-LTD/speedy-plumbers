@@ -1,0 +1,67 @@
+.areas-search {
+  display: flex; align-items: center; gap: 12px;
+  padding: 14px 18px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid var(--ink-100);
+  box-shadow: var(--shadow-sm);
+  max-width: 560px;
+}
+.areas-search svg { color: var(--brand-600); }
+.areas-search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font: inherit;
+  background: transparent;
+  color: var(--ink-900);
+}
+
+.areas-pills--left {
+  justify-content: flex-start;
+  margin-top: 8px;
+}
+
+.postcode-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+@media (max-width: 720px) {
+  .postcode-grid { grid-template-columns: 1fr; }
+}
+
+.postcode-card {
+  background: #fff;
+  border: 1px solid var(--ink-100);
+  border-radius: var(--radius);
+  padding: 22px;
+  box-shadow: var(--shadow-sm);
+}
+.postcode-card__head {
+  display: flex; align-items: center; gap: 14px;
+  margin-bottom: 16px;
+}
+.postcode-card__prefix {
+  width: 52px; height: 52px;
+  border-radius: 14px;
+  display: grid; place-items: center;
+  background: linear-gradient(135deg, var(--brand-50), #fff);
+  color: var(--brand-700);
+  font-weight: 800;
+  border: 1px solid var(--brand-100);
+}
+.postcode-card__head strong { display: block; color: var(--ink-900); }
+.postcode-card__head span { color: var(--ink-500); font-size: .82rem; }
+
+.postcode-card__codes {
+  display: flex; flex-wrap: wrap; gap: 6px;
+}
+.postcode-chip {
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--ink-50);
+  color: var(--ink-700);
+  font-size: .82rem;
+  font-weight: 600;
+}

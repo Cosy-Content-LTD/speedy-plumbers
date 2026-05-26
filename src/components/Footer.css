@@ -1,0 +1,86 @@
+.footer {
+  background: var(--ink-900);
+  color: rgba(255,255,255,0.78);
+  padding-top: 72px;
+}
+.footer h4 {
+  color: #fff;
+  font-size: .92rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+  font-weight: 700;
+}
+.footer__grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+  gap: 48px 32px;
+  padding-bottom: 56px;
+}
+@media (max-width: 920px) {
+  .footer__grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .footer__grid { grid-template-columns: 1fr; gap: 36px; }
+}
+
+.brand--dark .brand__name { color: #fff; }
+.brand--dark .brand__sub  { color: rgba(255,255,255,0.55); }
+
+.footer__logo-wrap {
+  display: inline-block;
+  background: #fff;
+  padding: 10px 16px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+.footer__logo-wrap img {
+  height: 48px;
+  width: auto;
+  display: block;
+}
+
+.footer__about {
+  color: rgba(255,255,255,0.7);
+  margin-top: 18px;
+  margin-bottom: 18px;
+  max-width: 36ch;
+}
+
+.footer__badges { display: flex; flex-wrap: wrap; gap: 8px; }
+.footer__badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.85);
+  font-size: .78rem; font-weight: 600;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.footer__col ul {
+  list-style: none; padding: 0; margin: 0;
+  display: flex; flex-direction: column; gap: 10px;
+}
+.footer__col a {
+  color: rgba(255,255,255,0.7);
+  transition: color .15s ease;
+}
+.footer__col a:hover { color: #fff; }
+
+.footer__contact li {
+  display: flex; align-items: flex-start; gap: 10px;
+  color: rgba(255,255,255,0.78);
+}
+.footer__contact svg { margin-top: 3px; color: rgba(255,255,255,0.5); flex-shrink: 0; }
+
+.footer__bottom {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding: 22px 0;
+  font-size: .85rem;
+  color: rgba(255,255,255,0.5);
+}
+.footer__bottom-inner {
+  display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+}
+.footer__small { color: rgba(255,255,255,0.4); font-size: .8rem; }

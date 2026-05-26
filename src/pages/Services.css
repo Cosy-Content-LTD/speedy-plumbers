@@ -1,0 +1,81 @@
+.page-hero {
+  padding: clamp(56px, 8vw, 90px) 0 clamp(32px, 5vw, 50px);
+  background: linear-gradient(180deg, #f3f7ff 0%, #ffffff 100%);
+}
+.page-hero .eyebrow {
+  display: inline-block;
+  color: var(--brand-600);
+  font-weight: 600; font-size: .82rem; letter-spacing: .12em;
+  text-transform: uppercase; margin-bottom: 14px;
+}
+.page-hero h1 { max-width: 22ch; }
+.page-hero p { max-width: 60ch; font-size: 1.07rem; color: var(--ink-500); }
+.page-hero__cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
+
+.services-list { display: flex; flex-direction: column; gap: clamp(56px, 8vw, 96px); }
+
+.service-row {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 56px;
+  align-items: center;
+  scroll-margin-top: calc(var(--header-h) + 24px);
+}
+.service-row--reverse { grid-template-columns: 1.15fr 1fr; }
+.service-row--reverse > div:last-child { order: -1; }
+.service-row--reverse .service-row__media { order: 0; }
+
+@media (max-width: 920px) {
+  .service-row,
+  .service-row--reverse {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .service-row--reverse > div:last-child { order: 0; }
+}
+
+.service-row__media {
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  position: relative;
+  box-shadow: var(--shadow);
+  background: var(--brand-900);
+}
+.service-row__media img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+}
+.service-row__media::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, transparent 55%, rgba(10,42,100,0.45));
+  pointer-events: none;
+}
+.service-row__badge {
+  position: absolute;
+  left: 18px; bottom: 18px;
+  width: 48px; height: 48px;
+  border-radius: 12px;
+  background: var(--brand-600);
+  display: grid; place-items: center;
+  box-shadow: 0 8px 18px rgba(31,111,235,0.4);
+  z-index: 1;
+}
+
+.service-row h2 { margin-top: 8px; }
+.service-row__cta { display: flex; gap: 12px; margin-top: 24px; flex-wrap: wrap; }
+
+.cta-banner {
+  padding: clamp(48px, 7vw, 80px) 0;
+}
+.cta-banner__inner {
+  display: flex; justify-content: space-between; gap: 32px; align-items: center; flex-wrap: wrap;
+}
+.cta-banner h2 { margin-bottom: 8px; }
+.cta-banner p { color: rgba(255,255,255,0.78); margin: 0; }
+.cta-banner__buttons { display: flex; gap: 12px; flex-wrap: wrap; }
+.cta-banner .eyebrow {
+  display: inline-block; font-weight: 600; font-size: .82rem; letter-spacing: .12em;
+  text-transform: uppercase; color: var(--brand-200); margin-bottom: 8px;
+}
